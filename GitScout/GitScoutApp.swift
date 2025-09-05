@@ -2,7 +2,7 @@
 //  GitScoutApp.swift
 //  GitScout
 //
-//  Created by Vitor on 05/09/25.
+//  Created on 5 de setembro de 2025.
 //
 
 import SwiftUI
@@ -11,7 +11,7 @@ import SwiftUI
 struct GitScoutApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashView()
         }
     }
 }

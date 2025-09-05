@@ -2,20 +2,14 @@
 //  ContentView.swift
 //  GitScout
 //
-//  Created by Vitor on 05/09/25.
+//  Created on 5 de setembro de 2025.
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        SearchView()
     }
 }
 
